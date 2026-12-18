@@ -29,7 +29,7 @@
     "clsx": "^2.1.1",
     "geist": "^1.7.2",
     "lucide-react": "^1.52.0",
-    "next": "16.4.3",
+    "next": "16.5.3",
     "pg": "^8.23.1",
     "posthog-js": "^1.438.7",
     "posthog-node": "^5.55.1",
@@ -49,14 +49,14 @@
     "@types/react-dom": "^19",
     "dotenv": "^18.0.6",
     "eslint": "^9",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "16.5.3",
     "prisma": "7.10.0",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.9.3",
     "vitest": "^4.1.11"
   },
   "engines": {
-    "node": ">=20.9"
+    "node": "26.x"
   },
   "overrides": {
     "deepmerge-ts": "^8.0.2",
